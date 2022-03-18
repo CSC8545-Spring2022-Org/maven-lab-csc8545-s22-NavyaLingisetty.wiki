@@ -215,3 +215,4 @@ pom.xml
 so all the required bindings pom.xml that contains all the dependencies and class file are there in the jar file.
 
 7. output of the jar file after executing it in command prompt
+![](https://user-images.githubusercontent.com/43500814/158916387-36aac00b-868f-4546-a992-e63b7c37d697.png)
