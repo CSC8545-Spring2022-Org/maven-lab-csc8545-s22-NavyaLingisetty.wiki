@@ -199,11 +199,19 @@ Maven-surefire plugin 2.22.2 tests the testcases of the application
 
 b. maven-jar and maven-assembly plugin are invoked additionally to produce the output.
 c. jar file contents contain the class file and pom.xml file
+
+initially got an error while trying to open through 7zip tried to open through including jar file execution command in the run file but didn't work out. Contacted TA and got it resolved.
+![](https://user-images.githubusercontent.com/43500814/158912556-e6f4f1a8-7008-40bd-8368-8f928f357eb5.png)
+
+
 C:\github-repos\maven-lab\target\maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar\edu\studio\sample\ 
 ConsoleApp.class
+![](https://user-images.githubusercontent.com/43500814/158915676-c22c6440-ce9e-4e1a-810e-7f1927ef03d9.png)
+
 C:\github-repos\maven-lab\target\maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar\META-INF\maven\edu.studio\maven-lab\
 pom.properties
 pom.xml
-
+![](https://user-images.githubusercontent.com/43500814/158915738-d0f69f05-1f96-45df-afae-6027ae15d9fd.png)
 so all the required bindings pom.xml that contains all the dependencies and class file are there in the jar file.
 
+7. output of the jar file after executing it in command prompt
