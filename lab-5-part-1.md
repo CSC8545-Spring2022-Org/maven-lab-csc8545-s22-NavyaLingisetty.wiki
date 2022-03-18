@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/43500814/158912496-d1e60944-e92f-4ad4-a0af-360447410973.png)
 Welcome to the maven-lab-csc8545-s22-NavyaLingisetty wiki!
 
 checked if JDK is selected in installed JREs
