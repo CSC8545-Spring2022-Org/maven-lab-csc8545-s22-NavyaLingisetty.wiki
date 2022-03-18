@@ -216,3 +216,8 @@ so all the required bindings pom.xml that contains all the dependencies and clas
 
 7. output of the jar file after executing it in command prompt
 ![](https://user-images.githubusercontent.com/43500814/158916387-36aac00b-868f-4546-a992-e63b7c37d697.png)
+
+
+
+8.
+In this lab it was interesting executing a jar file in the command prompt and output was displayed showing the maven dependent jar file can be executed in any command prompt with java set its classpath.
