@@ -13,3 +13,8 @@ In Jenkin Job the jar files are created and tried to locate the file in file exp
 " screenshots of the same are attached as below.
 
 ![](https://user-images.githubusercontent.com/43500814/163727797-ecec8a96-1922-4f4e-8345-301ab212d733.png)
+
+I have set the build for every 2 mins initially and it was failing this might be because the initial build was using resources but I changed it to build periodically for 30 mins and it was built successfully.
+
+![](https://user-images.githubusercontent.com/43500814/163822961-e1e694f9-f726-44c9-b8e3-2cd28dd06b8b.png)
+
